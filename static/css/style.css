@@ -1,0 +1,63 @@
+/* style.css */
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding-top: 50px;
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.highlight { color: #007bff; }
+
+fieldset{
+  margin-top: 20px;
+  text-align: center;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  min-width: 50vw;
+  max-width: 90vw;
+}
+
+.radio-container {
+    /* 1. Make it a vertical list */
+    display: flex;
+    flex-direction: column; 
+    gap: 4px; /* Adds space between the buttons */
+
+    /* 2. Shrink the container to fit the content */
+    width: fit-content; 
+
+    /* 3. Center the container itself */
+    margin: 0 auto; 
+    
+    /* 4. Ensure the text inside aligns to the left */
+    text-align: left;
+}
+
+.radio-container label {
+    display: flex;
+    align-items: center; /* Vertically centers the dot with the text */
+    cursor: pointer;     /* Shows a hand icon on hover */
+}
+
+.radio-container input[type="radio"] {
+    margin-right: 10px;  /* Adds space between the dot and the text */
+}
+
+.display {
+    /* 1. Limit the width to the available space (the viewport/container) */
+    max-width: 90vw;
+
+    /* 2. Add a horizontal scrollbar ONLY if the content is too wide */
+    overflow-x: auto;
+
+    /* 3. Crucial for ASCII: Force text to stay on one line (no wrapping) */
+    white-space: pre;
+
+    /* Optional: Makes the scrollbar box look cleaner */
+    display: block;
+    border-radius: 4px;
+}
