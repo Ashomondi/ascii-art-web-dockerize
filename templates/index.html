@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>ASCII Art Web</title>
+    <script src="/static/js/script.js" defer></script>
+</head>
+<body>
+    <h1 id="title">{{.Title}}</h1>
+    <p id="message">{{.Message}}</p>
+    <button id="colorBtn">Toggle Color</button>
+
+    <form action="/ascii-art" method="POST">
+      <fieldset>
+        <!-- <legend>Banner Style:</legend> -->
+        <div class="radio-container">
+          <label for="standard"><input type="radio" id="standard" name="banner" value="standard" checked />Standard</label>
+          <label for="shadow"><input type="radio" id="shadow" name="banner" value="shadow" />Shadow</label>
+          <label for="thinkertoy"><input type="radio" id="thinkertoy" name="banner" value="thinkertoy" />Thinkertoy</label>
+        </div>
+
+        <textarea id="input" name="input" rows="5" cols="33" placeholder="It was a dark and stormy night..." required></textarea>
+        <div>
+          <button type="submit" id="asciiBtn" onclick="generateArt()">Generate Art</button>
+        </div>
+      </fieldset>
+    </form>
+    {{if .Banner}}
+      <fieldset>
+        <legend>Ascii Art</legend>
+          <div class="display">
+            <pre id="artwork">{{.Banner}}</pre>
+          </div>
+      </fieldset>
+    {{end}}
+</body>
+</html>
