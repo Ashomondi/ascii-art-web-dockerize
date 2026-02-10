@@ -70,7 +70,7 @@ func (app *Application) ASCII(w http.ResponseWriter, r *http.Request) {
 	}
 
 	selectedBanner := r.PostFormValue("banner")
-	selectedBanner = "pkg/" + selectedBanner + ".txt"
+	selectedBanner = "static/banner/" + selectedBanner + ".txt"
 	bannerLines, err := pkg.ReadBannerFile(selectedBanner)
 	if err != nil {
 		errorHandler(http.StatusInternalServerError, app, w)
