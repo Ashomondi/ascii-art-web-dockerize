@@ -1,12 +1,13 @@
 package main
 
 import (
-	"ascii-art-web/internal/handlers"
-	"ascii-art-web/internal/server"
 	"flag"
 	"fmt"
 	"log"
 	"os"
+
+	"ascii-art-web-dockerize/internal/handlers"
+	"ascii-art-web-dockerize/internal/server"
 )
 
 // These variables are populated at build time via -ldflags

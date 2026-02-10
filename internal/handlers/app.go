@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"strconv"
 
-	"ascii-art-web/internal/models"
-	"ascii-art-web/pkg"
+	"ascii-art-web-dockerize/internal/models"
+	"ascii-art-web-dockerize/pkg"
 )
 
 // Application holds the dependencies for our handlers (like templates).

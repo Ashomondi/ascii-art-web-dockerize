@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"time"
 
-	"ascii-art-web/internal/handlers"
+	"ascii-art-web-dockerize/internal/handlers"
 )
 
 // New returns a configured HTTP server with timeouts and routes.
