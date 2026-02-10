@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 
 # --- Configuration ---
-APP_NAME="Ascii-art-web"
+APP_NAME="ascii-art-web"
 PORT=6969
-CONTAINER_NAME="Ascii-art-web-dockerize"
+CONTAINER_NAME="ascii-art-web-dockerize"
 
 # --- Metadata Extraction ---
 # Get current git commit and time for the build args

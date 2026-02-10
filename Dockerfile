@@ -30,7 +30,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build \
 FROM alpine:latest
 
 # --- INDUSTRY STANDARD METADATA (OCI LABELS) ---
-LABEL org.opencontainers.image.title="Ascii-art-web"
+LABEL org.opencontainers.image.title="ascii-art-web"
 LABEL org.opencontainers.image.description="A simple, modular Go HTTP web ASCII art text generator \
 written in Go (Golang), that converts provided text to an ascii art styled banner."
 LABEL org.opencontainers.image.authors="Haji Ibrahim <hajisml@outlook.com> \
