@@ -1,14 +1,36 @@
 package main
 
 import (
-	"log"
-
 	"ascii-art-web/internal/handlers"
 	"ascii-art-web/internal/server"
+	"flag"
+	"fmt"
+	"log"
+	"os"
+)
+
+// These variables are populated at build time via -ldflags
+var (
+	Version   = "dev"
+	Commit    = "none"
+	BuildTime = "unknown"
 )
 
 func main() {
+	// Parse flags (e.g., ./server -version)
+	displayVersion := flag.Bool("version", false, "Display version and exit")
+	flag.Parse()
+
+	if *displayVersion {
+		fmt.Printf("Version:    %s\n", Version)
+		fmt.Printf("Commit:     %s\n", Commit)
+		fmt.Printf("Build Time: %s\n", BuildTime)
+		os.Exit(0)
+	}
+
 	// 1. Initialize the Application (Load Templates)
+	log.Printf("Starting %s (Commit: %s, Built: %s)", Version, Commit, BuildTime)
+
 	app, err := handlers.NewApplication()
 	if err != nil {
 		log.Fatalf("Failed to initialize application: %v", err)
