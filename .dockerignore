@@ -1,0 +1,9 @@
+# .dockerignore
+# This prevents overhead on Container build context
+build/
+.git
+.vscode
+.DS_Store
+README.md
+Dockerfile
+Makefile
