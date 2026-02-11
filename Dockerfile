@@ -34,7 +34,7 @@ LABEL org.opencontainers.image.title="ascii-art-web"
 LABEL org.opencontainers.image.description="A simple, modular Go HTTP web ASCII art text generator \
 written in Go (Golang), that converts provided text to an ascii art styled banner."
 LABEL org.opencontainers.image.authors="Haji Ibrahim <hajisml@outlook.com> \
-Ashley Omondi <ashomondi@gmail.com>"
+Ashley Omondi <adhiamboa745@gmail.com>"
 LABEL org.opencontainers.image.source="https://learn.zone01kisumu.ke/git/ashomondi/ascii-art-web-dockerize"
 LABEL org.opencontainers.image.version="${VERSION}"
 LABEL org.opencontainers.image.licenses="MIT"
