@@ -1,6 +1,6 @@
 ## STAGE 1: Build the binary
-# We use the official Go image to compile the application
-FROM golang:1.24-alpine AS builder
+# We use the official (fully qualified) Go image to compile the application
+FROM docker.io/library/golang:1.24-alpine AS builder 
 
 # Set the working directory inside the container
 WORKDIR /app
@@ -26,8 +26,8 @@ RUN CGO_ENABLED=0 GOOS=linux go build \
     -ldflags "-X main.Version=${VERSION} -X main.Commit=${COMMIT} -X main.BuildTime=${BUILD_TIME}" \
     -o /app/build/ascii-art-web cmd/main.go
 
-## STAGE 2: Create the final lean image
-FROM alpine:latest
+## STAGE 2: Create the final lean image (still using fully qualified name)
+FROM docker.io/library/alpine:latest
 
 # --- INDUSTRY STANDARD METADATA (OCI LABELS) ---
 LABEL org.opencontainers.image.title="ascii-art-web"
