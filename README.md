@@ -17,6 +17,7 @@ management**. It serves dynamic HTML templates alongside static Assets
 1. **[Haji Ibrahim](https://github.com/hajisml)**
 1. **[Margaret Kerubo](https://github.com/margaretkerubo)**
 1. **[Faisal Imali](https://github.com/faimali)**
+1. **[Ashley Omondi](https://github.com/ashomondi)**
 
 ## Usage: How to run
 
